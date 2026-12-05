@@ -34,7 +34,7 @@ Pay per result: **$5.00 per 1,000 countys**, with no subscription. The [Store pa
 
 ## Related Clearfeed Labs Actors
 - [Storm & Hail Damage Leads: NOAA Hail Reports by ZIP Code](https://apify.com/clearfeedlabs/storm-roofing-feed): ZIP codes hit by hail, wind and tornado warnings
-- [Local Business Leads Finder: Emails & Phones, No Google](https://apify.com/clearfeedlabs/local-business-leads): local business leads with phones and websites
+- [Local Business Leads Scraper: Emails & Phones, No Google Maps](https://apify.com/clearfeedlabs/local-business-leads): local business leads with phones and websites
 - [311 Complaints by District: Pain-Point & Spike Tracker](https://apify.com/clearfeedlabs/district-pain-point-tracker): 311 complaint spikes by council district
 - [All Clearfeed Labs Actors](https://apify.com/clearfeedlabs)
 
